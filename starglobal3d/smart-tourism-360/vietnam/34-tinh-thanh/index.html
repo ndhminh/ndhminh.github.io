@@ -598,7 +598,7 @@
 
   <div class="wrap">
     <div class="stage" id="stage">
-      <img id="scene" alt="360° panorama of the Imperial Citadel of Thăng Long on Star Global 3D">
+      <img id="scene" src="scene.png" alt="Panorama of the Imperial Citadel of Thăng Long">
       <button class="launch" id="open" type="button"><svg class="i">
           <use href="#cal" />
         </svg>Plan your visit</button>
@@ -827,7 +827,7 @@
         { d: "A fuller visit adding archaeology and twentieth-century history.", u: "2–3 hours", n: "indicative, HanoiGo guidance", s: [["Đoan Môn", "Enter the royal precinct"], ["Kính Thiên Palace", "Dragon-carved steps and platform"], ["18 Hoàng Diệu", "Excavated layers, wells and foundations"], ["House and bunker D67", "Wartime headquarters, 1954–75"], ["Exhibitions", "Artefacts from the site"]] }
       ];
       function $(i) { return document.getElementById(i) }
-      var stage = $("stage"), scene = $("scene"); scene.src = IM.far;
+      var stage = $("stage"), scene = $("scene");
       function hl(i) {
         var h = HL[i]; $("hT").textContent = h.t; $("hD").textContent = h.d; $("hW").textContent = h.w;
         var a = ""; if (h.v && h.im) a += '<button class="btn p" type="button" data-scene="' + h.im + '">View in 360°</button>';
